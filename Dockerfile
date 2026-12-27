@@ -1,4 +1,4 @@
-FROM alpine:3.24.3
+FROM alpine:3.25.0
 
 LABEL "org.opencontainers.image.title"="GitOps Container"
 LABEL "org.opencontainers.image.source"="https://github.com/MrTech12/gitops-container"
